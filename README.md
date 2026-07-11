@@ -1,10 +1,10 @@
 <h2 align="left">Hi there! 👋</h2>
 
-I am **Shree Veni Muralitharan**, an **Analytics and AI Engineer** based in **Ottawa, Canada** — 4+ years of enterprise experience delivering **Power BI dashboards**, **SQL-driven data pipelines**, and **Python automation** at companies like **Nokia** and **Acies Global**.
+I am **Shree Veni Muralitharan**, an **Analytics and AI Engineer** based in **Ottawa, Canada** - 4+ years of enterprise experience delivering **Power BI dashboards**, **SQL-driven data pipelines**, and **Python automation** at companies like **Nokia** and **Acies Global**.
 
 - 📌 I'm currently looking for opportunities in **Data Analytics, BI Development, and AI/ML** roles across Canada.
 - 🧪 I'm currently learning and experimenting with **Generative AI**, **LLM Prompt Engineering**, and **RAG with ChromaDB**.
-- 🇫🇷 Fun Fact: I am learning **French** and I'm bilingual in English & French!
+- 😎 On a mission to become fully bilingual - French lessons in progress, petit à petit!
 
 ### 🛠️ Languages & Tools:
 
